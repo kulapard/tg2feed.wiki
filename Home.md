@@ -1,1 +1,1 @@
-[rss](../rss.xml)
+[rss](wiki/rss.xml)
