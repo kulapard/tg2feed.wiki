@@ -1,1 +1,1 @@
-Welcome to the tg2rss wiki!
+[rss](../rss.xml)
